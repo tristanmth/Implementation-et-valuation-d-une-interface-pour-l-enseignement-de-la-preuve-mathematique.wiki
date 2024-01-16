@@ -16,9 +16,19 @@ Mercredi 8 novembre
          Quel langage de programation utiliser?
          - Codé en js/html
 
+         Est-ce qu'on veut que Coq indique le point d'interogation tout de suite? on veut que l'élève ait une démarche active pour demander la vérification.
+         - Pour éviter les frustrations du type quand on doit entrer son numéro de sécurité sociale, et que l'interface nous engueule parce qu'un numéro fait tant de chiffre et qu'on est en train d'en taper (du coup on n'a pas fini).
+
     A FAIRE POUR LA SUITE:
          Réaliser une interface naturelle, sans apprentissage supplémentaire pour l'élève (langage coq)
          Réaliser un/des scénario.i sur ces interfaces
+         Regarder du côté des logiciels de tableurs sur comment l'interface est conçu pour produire le tableau.
+         Regarder du côté des autres assistants de preuves.
+            Natural Number Game
+	     Regarder du côté des autres logiciels manipulant du graphique dans un contexte scolaire (Geogebra, etc.), et comment on fait la différence entre ce qu'on a entré et ce qu'on a reçu.
+	     Regarder les paquets graphiques R. En particulier sur l'aspect modulaire.
+         
+         On garde la généralité dans la tête : le but ultime serait d'importer un paquet et de voir des boutons spécifiques aparaitre (par exemple des boutons pour manipuler spécifiquement des tableaux de variation).
 
 
 Mercredi 17 Novembre
@@ -28,7 +38,10 @@ Mercredi 17 Novembre
         - En coq on peut faire tout ce que l'on veut, on peut implementer a peut pret tout et n'importe quoi grace a CAML qui est derriere coq.
 
         Est ce que les utilisateur ne veut pas etre trop perdu si l'interface change?
-        - Non car nous proposons cela aux nouveaux utilisateurs qui ne connaissent pas l'interface de coq.
+        - Pour les experts Coq, on pense que non.
+        - Pour les étudiants, iels verront a priori d'abord cette nouvelle interface, donc pas forcément.
+        - Jouer sur des icones dans l'angle des fenêtre pour indiquer leur sémantique (icone Coq, icone utilisateur par exemple).
+
 
     A FAIRE POUR LA SUITE:
         Comprendre le langage coq.
@@ -51,7 +64,7 @@ Mercredi 22 novembre
             - Que faire de l'historique des commandes?
             - Transformer le tableau de variation en textepour pouvoir l'enregistrer. Texte interprétable par coq.
             - Rajouter un bouton pour une zone de fonction vide (fonction non continu sur un interval).
-            - Lorsque l'eleve demande verification (?) expliciter l'erreur a l'eleve.
+            - Lorsque l'eleve demande verification (?) expliciter l'erreur a l'eleve. il rend explicite ce qui était implicite dans le tableau.
         Explication de la conception du "faux cop" pour pouvoir le decortiquer.
             Assez flou car complexe.
             Coeur de coq et quelque tatctique en CAML.
@@ -60,8 +73,7 @@ Mercredi 22 novembre
 
     A FAIRE POUR LA SUITE:
         Finir scénario avec les nouvelles interfaces graphiques suite au remarque ( ce que l'on veut dans l'absolu)
-        Regarder les autres interfaces graphique des assistants de preuves.
-
+        Commencer la bibliographie sur d'autres interfaces de Coq, voir comment elles ressemblent / interagissent. 
 
 Vendredi 24 Novembre	
 
