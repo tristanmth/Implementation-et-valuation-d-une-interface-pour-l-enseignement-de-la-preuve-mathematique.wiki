@@ -30,9 +30,10 @@ Résumé en anglais
 
 ## Diaporama
 
-# Soutenance intermédiaire
+### Soutenance intermédiaire
+[TER-1.pdf](https://github.com/user-attachments/files/15839043/TER-1.pdf)
 
-# Soutenance finale
+### Soutenance finale
 
 
 ## Compte rendu des réunions
@@ -497,4 +498,4 @@ Vendredi 15 décembre
         → Array [2, "?"]
 
 ## Vidéos
-[TER-1.pdf](https://github.com/user-attachments/files/15839043/TER-1.pdf)
+
