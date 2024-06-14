@@ -1,6 +1,41 @@
-Bienvenue a l' Implementation-et-valuation-d-une-interface-pour-l-enseignement-de-la-preuve-mathematique wiki!
+# Bienvenue a l' Implementation-et-valuation-d-une-interface-pour-l-enseignement-de-la-preuve-mathematique wiki!
 
-Rapports de reunions
+## Membre du groupe
+
+* Nathanaël Rasoamanana
+* Tristan Mathon
+
+## Résumé
+
+Résumé en francais
+
+## Summary
+
+Résumé en anglais
+
+## Documents à rendre
+
+*  Le cahier des charges;
+*  Le cahier de recette
+*  La conception détaillée/Plan de développement
+*  Le manuel d'utilisation
+*  Le manuel d'installation
+*  Le plan de tests
+*  La documentation interne du code
+*  Le code sources du programme
+*  Le rapport de projet
+*  Le résumé en français et en anglais ;
+*  La vidéo de démonstration;
+
+
+## Diaporama
+
+# Soutenance intermédiaire
+
+# Soutenance finale
+
+
+## Compte rendu des réunions
 
 Mercredi 8 novembre
 
@@ -134,6 +169,7 @@ Vendredi 15 décembre
             ...
 
 30 avril 2024
+
     Voir les documents à rendre et organisation. 
 
     Combiner les maquettes 
@@ -369,7 +405,7 @@ Vendredi 15 décembre
         → Réflexion sur la sauvegarde du tableau de variation : faut il créer un objet qui permet de sauvegarder le tableau de variation et ces modifications? faut il créer un objet qui permet de sauvegarder les verification et les validations faite? faut i lun objet pour sauvegarder les deux a la fois? ou faut il un objet qui permet de tout sauvegarer a la fois mais aussi qui permet de sauvegarder l’enviroonement actuel?
 
 
-Rapports des avancées en temps plein hebdomadaire et/ou bihebdomadaire
+## Rapports des avancées en temps plein hebdomadaire et/ou bihebdomadaire
 
 24 mai 2024
 
@@ -460,5 +496,5 @@ Rapports des avancées en temps plein hebdomadaire et/ou bihebdomadaire
         tabvar.compare_values(environnement, "5×(x + x)", "10×x")
         → Array [2, "?"]
 
-
-	
+## Vidéos
+[TER-1.pdf](https://github.com/user-attachments/files/15839043/TER-1.pdf)
