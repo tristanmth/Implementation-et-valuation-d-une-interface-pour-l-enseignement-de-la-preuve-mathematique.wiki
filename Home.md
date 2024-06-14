@@ -325,6 +325,7 @@ Vendredi 15 décembre
         Description: Lit une suite de commande dans une chaine de caractères JavaScript.
 
 13 mai 2024
+
     Faire des tests avec le repertoire decris lors de la derniere réunion et le tableau de variation pour compléter l'API. 
     Mais il y a quand même des fonctions qui manquent: 
     - interesting_values()
@@ -333,6 +334,7 @@ Vendredi 15 décembre
     A voir si on peu pas en rajouter d'autre ou a en modifier
 
 4 juin 2024
+
     A faire :
     - Rédaction du rapport et de la documentation interne
     - Programmer un vérfieur d'erreurs pour le tableau
@@ -347,6 +349,7 @@ Vendredi 15 décembre
         .traiter les fonctions une par une
 
 12 juin 2024
+
     ** A faire ** 
     Uniformiser le code (il faut qu’on ait une même convention) 
     → Les retours dans les fonctions doivent être des tableaux (succès, échec). 
@@ -412,6 +415,7 @@ Rapports des avancées en temps plein hebdomadaire et/ou bihebdomadaire
     L'ajout de colonnes permet d'ajouter une nouvelle valeur que l'utilisateur pourra modifier (cf : VALEURS). Si à un moment l'utilisateur se rend compte qu'il n'a pas besoin de cette valeur ou s'il a ajouté une valeur en trop, alors il pourra supprimer cette valeur. Il pourra le faire en survolant la valeur et un menu déroulant apparaîtra avec le choix de "changer" et "supprimer". S'il choisit "supprimer", alors la colonne où se situe la valeur disparaît, ainsi que la colonne juste à sa droite (colonne ajout de valeur), car sinon, deux colonnes ajout de valeur seraient côte à côte, ce qui n'a pas d'intérêt.
 
 31 mai 2024
+
     Cette semaine, nous avons fini les derniers détails de la maquette afin qu'elle soit utilisable. Nous avons prévu de mettre en place d'autres modalités importante, mais il nous reste peu de temps. Les voici :
     - donner un nom aux sous-fonctions
     - La comparaison de variables ne se fait que deux à deux successivement. On pourrait comparer les bornes entre elles et puis regarder ce qui ne va pas à l'intérieur.
