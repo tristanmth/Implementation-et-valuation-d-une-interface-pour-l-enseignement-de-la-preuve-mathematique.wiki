@@ -7,11 +7,16 @@
 
 ## Résumé
 
-Résumé en francais
+Dans le cadre de notre Travail d’Études et de Recherche (TER), nous avons développé une interface graphique pour un assistant de preuve. Notre objectif était d’intégrer des assistants de preuve dans les cours de mathématiques. Plus précisément, nous avons concentré nos efforts sur la représentation des tableaux de variation, combinant harmonieusement la partie assistant de preuve avec l’interface utilisateur.
+
+Nous avons choisi de coder l’interface principalement en JavaScript, conformément aux directives de nos tuteurs. Ce choix s’explique par le fait que ce projet sera à long terme implémenté sur JsCoq, un assistant à la preuve mathématique basé sur le web. Malgré quelques améliorations possibles, le résultat est fonctionnel et répond à nos attentes. Étant donné que ce projet s’inscrit dans la durée, nous espérons que la documentation que nous fournissons sera utile à ceux qui poursuivront ce travail.
 
 ## Summary
 
-Résumé en anglais
+As part of our Research and Study Project (TER), we developed a graphical interface for a proof assistant. Our goal was to integrate proof assistants into mathematics courses. Specifically, we focused on representing variation tables, seamlessly combining the proof assistant functionality with the user interface.
+
+We chose to primarily code the interface in JavaScript, following the guidance of our tutors. This decision was influenced by the long-term plan to implement this project in JsCoq, a web-based mathematical proof assistant. Despite some possible improvements, the result is functional and meets our expectations. Given the project’s long-term nature, we hope that the documentation we provide will be helpful to those who continue this work.
+
 
 ## Documents à rendre
 
