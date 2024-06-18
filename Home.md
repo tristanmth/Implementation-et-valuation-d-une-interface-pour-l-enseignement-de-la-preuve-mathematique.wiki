@@ -20,7 +20,7 @@ We chose to primarily code the interface in JavaScript, following the guidance o
 
 ## Documents à rendre
 
-*  Le cahier des charges;
+*  [Le cahier des charges](https://github.com/tristanmth/Implementation-et-valuation-d-une-interface-pour-l-enseignement-de-la-preuve-mathematique/blob/main/TER_Mathon_Rasoamanana/Document_a_rendre/TER_cahier_des_charges.docx.pdf)
 *  Le cahier de recette
 *  La conception détaillée/Plan de développement
 *  Le manuel d'utilisation
@@ -29,8 +29,6 @@ We chose to primarily code the interface in JavaScript, following the guidance o
 *  La documentation interne du code
 *  Le code sources du programme
 *  Le rapport de projet
-*  Le résumé en français et en anglais ;
-*  La vidéo de démonstration;
 
 
 ## Diaporama
