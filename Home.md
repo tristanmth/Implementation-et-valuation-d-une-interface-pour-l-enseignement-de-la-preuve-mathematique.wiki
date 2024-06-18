@@ -21,14 +21,14 @@ We chose to primarily code the interface in JavaScript, following the guidance o
 ## Documents à rendre
 
 *  [Le cahier des charges](https://github.com/tristanmth/Implementation-et-valuation-d-une-interface-pour-l-enseignement-de-la-preuve-mathematique/blob/main/TER_Mathon_Rasoamanana/Document_a_rendre/TER_cahier_des_charges.docx.pdf)
-*  Le cahier de recette
-*  La conception détaillée/Plan de développement
-*  Le manuel d'utilisation
-*  Le manuel d'installation
-*  Le plan de tests
-*  La documentation interne du code
-*  Le code sources du programme
-*  Le rapport de projet
+*  [Le cahier de recette](https://github.com/tristanmth/Implementation-et-valuation-d-une-interface-pour-l-enseignement-de-la-preuve-mathematique/blob/main/TER_Mathon_Rasoamanana/Document_a_rendre/TER_cahier_de_recette.docx.pdf)
+*  [La conception détaillée/Plan de développement](https://github.com/tristanmth/Implementation-et-valuation-d-une-interface-pour-l-enseignement-de-la-preuve-mathematique/blob/main/TER_Mathon_Rasoamanana/Document_a_rendre/TER_plan_de_developpement.docx.pdf)
+*  [Le manuel d'utilisation](https://github.com/tristanmth/Implementation-et-valuation-d-une-interface-pour-l-enseignement-de-la-preuve-mathematique/blob/main/TER_Mathon_Rasoamanana/Document_a_rendre/MANUEL%20D%E2%80%99UTILISATION.pdf)
+*  [Le manuel d'installation](https://github.com/tristanmth/Implementation-et-valuation-d-une-interface-pour-l-enseignement-de-la-preuve-mathematique/blob/main/TER_Mathon_Rasoamanana/Document_a_rendre/MANUEL%20D%E2%80%99INSTALLATION.pdf)
+*  [Le plan de tests](https://github.com/tristanmth/Implementation-et-valuation-d-une-interface-pour-l-enseignement-de-la-preuve-mathematique/blob/main/TER_Mathon_Rasoamanana/Document_a_rendre/PLAN%20DE%20TESTS.pdf)
+*  [La documentation interne du code](https://github.com/tristanmth/Implementation-et-valuation-d-une-interface-pour-l-enseignement-de-la-preuve-mathematique/blob/main/TER_Mathon_Rasoamanana/Document_a_rendre/DOCUMENTATION%20INTERNE-1.pdf)
+*  [Le code sources du programme](https://github.com/tristanmth/Implementation-et-valuation-d-une-interface-pour-l-enseignement-de-la-preuve-mathematique/tree/main/TER_Mathon_Rasoamanana/Prototype_tabvar/src)
+*  [Le rapport de projet](https://github.com/tristanmth/Implementation-et-valuation-d-une-interface-pour-l-enseignement-de-la-preuve-mathematique/blob/main/TER_Mathon_Rasoamanana/Document_a_rendre/RAPPORT%20TER-1.pdf)
 
 
 ## Diaporama
