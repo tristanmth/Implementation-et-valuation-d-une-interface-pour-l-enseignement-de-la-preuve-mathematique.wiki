@@ -33,10 +33,9 @@ We chose to primarily code the interface in JavaScript, following the guidance o
 
 ## Diaporama
 
-### Soutenance intermédiaire
-[TER-1.pdf](https://github.com/user-attachments/files/15839043/TER-1.pdf)
+[Soutenance intermédiaire](https://github.com/user-attachments/files/15839043/TER-1.pdf)
 
-### Soutenance finale
+Soutenance finale
 
 
 ## Compte rendu des réunions
