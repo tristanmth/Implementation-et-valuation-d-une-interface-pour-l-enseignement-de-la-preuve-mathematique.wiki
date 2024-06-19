@@ -38,6 +38,9 @@ We chose to primarily code the interface in JavaScript, following the guidance o
 Soutenance finale
 
 
+## Vidéos
+
+
 ## Compte rendu des réunions
 
 Mercredi 8 novembre
@@ -499,5 +502,5 @@ Vendredi 15 décembre
         tabvar.compare_values(environnement, "5×(x + x)", "10×x")
         → Array [2, "?"]
 
-## Vidéos
+
 
